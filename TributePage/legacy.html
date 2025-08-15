@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tony Stark Legacy</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="tab-container" id="tab-container">
+        <div class="tab-buttons">
+            <button class="tab-button active" onclick="openTab('cave-to-cosmos')">Cave to Cosmos</button>
+            <button class="tab-button" onclick="openTab('stark-stellar-feats')">Stark's Stellar Feats</button>
+            <button class="tab-button" onclick="openTab('holo-hero-shots')">Holo-Hero Shots</button>
+            <button class="tab-button" onclick="openTab('starks-wit-wisdom')">Stark's Wit & Wisdom</button>
+        </div>
+
+        <!-- Tab 1: Origin -->
+        <div id="cave-to-cosmos" class="tab-content active">
+            <h2>From Cave to Cosmos: Tony's Origin Saga</h2>
+            <p>Anthony Edward "Tony" Stark was born to Howard and Maria Stark, growing up as a prodigy in a world of
+                innovation. As the wealthy son of industrialist and weapons manufacturer Howard Stark, Tony inherited a
+                legacy of brilliance but also the burdens of a playboy lifestyle.</p>
+            <p>Initially depicted as the CEO of Stark Industries, the chief weapons manufacturer for the U.S. military,
+                Tony was a genius inventor but self-centered. His life changed dramatically when he was captured by
+                terrorists in Afghanistan. In a cave, with limited resources, he built his first Iron Man suit and the
+                arc reactor to keep shrapnel from reaching his heart, marking his transformation into a hero.</p>
+            <p>Portrayed by Robert Downey Jr., Tony became a founding member of the Avengers, evolving from an
+                ego-driven industrialist to a selfless protector. His relationships, including with Pepper Potts and his
+                mentorship of Peter Parker, added depth to his character. Tony's journey culminated in his ultimate
+                sacrifice in Avengers: Endgame, saving the universe from Thanos.</p>
+
+            <div class="quote-generator">
+                <button class="quote-button" onclick="generateQuote()">Get a Tony Stark Quote</button>
+                <p id="quote-display"></p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>Early Genius</h3>
+                    <p>Built his first circuit board at age 4 and graduated from MIT at 17.</p>
+                    <div class="details">Tony's prodigious talent was evident early, winning multiple awards like the
+                        MIT Robot Design Award.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2008: Birth of Iron Man</h3>
+                    <p>Survived open-heart surgery in a cave and built the Mark I suit.</p>
+                    <div class="details">Captured by terrorists, Tony escaped using a makeshift armored suit, forever
+                        changing his path and shutting down weapons manufacturing.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2012: Avengers Assemble</h3>
+                    <p>Joined the Avengers to defend Earth against Loki.</p>
+                    <div class="details">Tony's wit and tech prowess helped unite Earth's mightiest heroes for the first
+                        time.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2019: Ultimate Sacrifice</h3>
+                    <p>Defeated Thanos, saving the universe.</p>
+                    <div class="details">"I am Iron Man" – Tony's final words echoed his journey from ego to legend,
+                        leaving behind a family and a legacy.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Feats -->
+        <div id="stark-stellar-feats" class="tab-content">
+            <h2>Stark's Stellar Feats: Billionaire Blueprints</h2>
+            <p>Tony Stark's achievements span from groundbreaking inventions to heroic acts that shaped the Marvel
+                Cinematic Universe. As a genius inventor, he revolutionized technology and heroism.</p>
+            <p>One of his greatest successes was creating the arc reactor, a sustainable energy source that not only
+                powered his suits but also symbolized his heart—both literally and metaphorically. He shifted Stark
+                Industries from weapons to clean energy, inspiring global innovation.</p>
+            <p>Tony co-founded the Avengers, Ascending order, uniting gods, soldiers, and scientists against cosmic threats. His suits
+                evolved from the cave-built Mark I to advanced nanotechnology in Endgame. He mentored young heroes like
+                Spider-Man and even time-traveled to reverse Thanos' snap.</p>
+
+            <div class="timeline">
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>Stark Industries Revolution</h3>
+                    <p>Transformed from arms dealer to clean energy pioneer.</p>
+                    <div class="details">After his capture, Tony shut down weapons production and focused on sustainable
+                        tech, powering a greener future.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>Arc Reactor Mastery</h3>
+                    <p>Invented a miniature fusion reactor.</p>
+                    <div class="details">This device kept him alive and powered over 50 Iron Man suits, each more
+                        advanced than the last.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>Avengers Initiative</h3>
+                    <p>Co-founded and led Earth's mightiest heroes.</p>
+                    <div class="details">Tony's vision protected humanity from threats like Ultron, Loki, and Thanos.
+                    </div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>Time Heist Hero</h3>
+                    <p>Engineered time travel to undo the Snap.</p>
+                    <div class="details">In Endgame, Tony's intellect enabled the Avengers to retrieve the Infinity
+                        Stones, culminating in his sacrificial snap.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Gallery -->
+        <div id="holo-hero-shots" class="tab-content">
+            <h2>Holo-Hero Shots: Iconic Iron Visions</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('images/1852478.jpg')">
+                    <img src="images/1852478.jpg" alt="Avengers: Endgame" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/avenger-assemble.jpg')">
+                    <img src="images/avenger-assemble.jpg" alt="Avengers Assemble" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/tony-papper.jpg')">
+                    <img src="images/tony-papper.jpg" alt="Tony and Pepper" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/arc-reactor.jpg')">
+                    <img src="images/arc-reactor.jpg" alt="Arc Reactor" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/2330349.jpg')">
+                    <img src="images/2330349.jpg" alt="Tony Stark in Iron Man Suit" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/2330353.jpg')">
+                    <img src="images/2330353.jpg" alt="Tony Stark" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/1076922.png')">
+                    <img src="images/1076922.png" alt="Iron" />
+                </div>
+                <div class="gallery-item" onclick="openLightbox('images/8894948.jpg')">
+                    <img src="images/8894948.jpg" alt="Iron Man" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 4: Stark's Wit & Wisdom -->
+        <div id="starks-wit-wisdom" class="tab-content">
+            <h2>Stark's Wit & Wisdom: Quotes and Legacy Impact</h2>
+            <p>Tony Stark’s sharp wit, biting sarcasm, and profound wisdom defined his character, making him one of the most quotable heroes in the MCU. From snarky one-liners to heartfelt reflections, his words inspired fans and reshaped pop culture.</p>
+            <p>Beyond his suits, Tony’s influence sparked real-world interest in technology, AI, and innovation, cementing his status as a cultural icon. This section celebrates his verbal legacy and invites fans to share their favorite moments.</p>
+
+            <div class="quote-generator">
+                <button class="quote-button" onclick="generateWisdomQuote()">Get a Stark Quote</button>
+                <p id="wisdom-quote-display" class="quote-display"></p>
+            </div>
+
+            <div class="fan-quote-board">
+                <h3>Fan Quote Board</h3>
+                <p>Share your favorite Tony Stark moment or quote!</p>
+                <div class="quote-input">
+                    <input type="text" id="fan-quote" placeholder="Enter a Tony Stark quote or moment" />
+                    <button class="quote-button" onclick="addFanQuote()">Submit</button>
+                </div>
+                <div id="fan-quotes" class="fan-quotes"></div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2008: Iron Man Redefines Superheroes</h3>
+                    <p>Launched the MCU with wit and charisma.</p>
+                    <div class="details">Tony’s debut in Iron Man set a new standard for superhero films, blending humor, heart, and spectacle.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2012: Avengers Popularizes Team-Ups</h3>
+                    <p>His banter shaped the Avengers’ dynamic.</p>
+                    <div class="details">Tony’s one-liners, like “Genius, billionaire, playboy, philanthropist,” became cultural touchstones.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2019: Endgame’s Emotional Resonance</h3>
+                    <p>“I am Iron Man” echoes globally.</p>
+                    <div class="details">Tony’s final words became a rallying cry, inspiring memes, tributes, and fan art worldwide.</div>
+                </div>
+                <div class="timeline-item" onclick="toggleExpand(this)">
+                    <h3>2020s: Real-World Tech Inspiration</h3>
+                    <p>Influenced AI and robotics innovation.</p>
+                    <div class="details">Tony’s arc reactor and JARVIS inspired tech enthusiasts to explore sustainable energy and AI assistants.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Created in honor of Tony Stark, the man who proved "I am Iron Man." &copy; 2025</p>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <img id="lightbox-img" src="" alt="Enlarged Image" />
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
